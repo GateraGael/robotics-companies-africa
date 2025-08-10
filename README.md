@@ -19,6 +19,7 @@ List of robotics companies/organizations in Africa.
 | Robotic Innovations | Specialises in robotic system integration and design turnkey automation systems for a number of manufacturing applications. | https://roboticinnovations.co.za/ | South Africa | Manufacturing | active |
 | Robotics & Artificial Intelligence Nigeria | Build intelligent machines, train, and certify youth on ultra-modern courses in automation, robotics, 3D printing, CNC machining, artificial intelligence (AI), data science, and machine learning | https://rainigeria.com/ | Nigeria | Education | active |
 | Terra Industries | Protecting the world’s critical infrastructure | https://www.terraindustries.co/ | Nigeria | Security | active |
+| Zipline Drones | Zipline is on a mission to build the world’s first logistics system that serves all people equally. With operations in eight countries across four continents, and more than 100 million commercial autonomous miles flown to date, Zipline is transforming access to healthcare, consumer products, and food. | https://www.terraindustries.co/ | Rwanda, Ghana, Nigeria, Kenya, and Côte d'Ivoire | Logistics | active |
 
 
 >[!NOTE]
